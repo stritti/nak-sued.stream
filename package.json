@@ -28,7 +28,7 @@
     "@vue/compiler-sfc": "^3.5.46",
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.13.0",
-    "sass": "^1.108.2",
+    "sass": "^2.2.0",
     "unplugin-icons": "^24.0.1",
     "unplugin-vue-components": "^32.1.0",
     "vite": "^8.4.4",
