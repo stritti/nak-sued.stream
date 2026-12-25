@@ -27,7 +27,7 @@
     "@vitejs/plugin-vue": "^6.1.2",
     "@vue/compiler-sfc": "^3.5.46",
     "eslint": "^10.17.0",
-    "eslint-plugin-vue": "^10.13.0",
+    "eslint-plugin-vue": "^10.14.0",
     "sass": "^1.108.2",
     "unplugin-icons": "^24.0.1",
     "unplugin-vue-components": "^32.1.0",
