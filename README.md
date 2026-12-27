@@ -1,46 +1,13 @@
 # nak-sued.stream
 
-[![vue2](https://img.shields.io/badge/vue-2.x-brightgreen.svg)](https://vuejs.org/)
-[![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J33A8DT)
+**Der Dienst wurde zum 31.12.2026 eingestellt.**
 
-[nak-sued.stream](https://nak-sued.stream) is a service to
-manage unlisted published YouTube streams and share them protected by numeric pin.
-
-This service is developed especially for New Apostolic
-congregations to manage the live streams of the divine
-services.
-
-## Development & Contribution
-
-For local development [node.js](https://nodejs.org/) and
-npm has to be installed.
-
-### Project setup
+Dieses Repository enthält nur noch die statische Hinweisseite. Gottesdienste werden über
+[IPTV der Neuapostolischen Kirche](https://iptv.nak.org/) übertragen.
 
 ```sh
 npm install
-```
-
-### Compiles and hot-reloads for development
-
-```sh
-npm run serve
-```
-
-### Compiles and minifies for production
-
-```sh
 npm run build
 ```
 
-### Lints and fixes files
-
-```sh
-npm run lint
-```
-
-### Customize configuration
-
-See [Configuration Reference](https://cli.vuejs.org/config/).
+Plan zur Abschaltung: [docs/superpowers/specs/2026-12-27-abschaltung-design.md](docs/superpowers/specs/2026-12-27-abschaltung-design.md)
