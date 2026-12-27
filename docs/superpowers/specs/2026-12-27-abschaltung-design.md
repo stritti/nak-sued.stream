@@ -22,7 +22,7 @@ Nicht-Ziele: Nachfolgedienst, Weiterleitung einzelner Gemeinde-Links.
 | 28.12.2026 | Branch in `main` übernehmen (Veröffentlichung), danach den Airtable-Token widerrufen |
 | bis Anfang Januar 2027 | Airtable-Daten, EmailJS, Google Analytics und eigene Statistik löschen |
 | bis Anfang Januar 2027 | In Vercel Umgebungsvariablen und alte Deployments löschen |
-| bis Anfang Januar 2027 | Offene Pull Requests und Branches schließen, Repository archivieren |
+| bis Anfang Januar 2027 | Offene Pull Requests und Dependabot-Branches schließen (`archive/live-2026-12` bleibt), Repository archivieren |
 | 31.12.2027 | Vercel-Projekt, Mailadresse und Domain kündigen; Ko-fi-Verweis prüfen |
 
 ## Hinweisseite
