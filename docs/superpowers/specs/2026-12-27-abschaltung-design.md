@@ -2,7 +2,7 @@
 
 ## Ziel
 
-Den Dienst zum 31.12.2026 kontrolliert beenden. Alte Links zeigen einen Hinweis, Daten und
+Den Dienst zum 28.12.2026 kontrolliert beenden. Alte Links zeigen einen Hinweis, Daten und
 Konten werden aufgeräumt. Die Ankündigung ist bereits erfolgt.
 
 Nicht-Ziele: Nachfolgedienst, Weiterleitung einzelner Gemeinde-Links.
@@ -18,11 +18,11 @@ Nicht-Ziele: Nachfolgedienst, Weiterleitung einzelner Gemeinde-Links.
 
 | Wann | Was |
 |---|---|
-| bis 31.12.2026 | Hinweisseite bauen; bei Bedarf Daten aus Airtable exportieren |
-| 01.01.2027 | Branch in `main` übernehmen (Veröffentlichung), danach den Airtable-Token widerrufen |
-| erste Januarwoche | Airtable-Daten, EmailJS, Google Analytics und eigene Statistik löschen |
-| erste Januarwoche | In Vercel Umgebungsvariablen und alte Deployments löschen |
-| erste Januarwoche | Offene Pull Requests und Branches schließen, Repository archivieren |
+| bis 28.12.2026 | Hinweisseite bauen; bei Bedarf Daten aus Airtable exportieren |
+| 28.12.2026 | Branch in `main` übernehmen (Veröffentlichung), danach den Airtable-Token widerrufen |
+| bis Anfang Januar 2027 | Airtable-Daten, EmailJS, Google Analytics und eigene Statistik löschen |
+| bis Anfang Januar 2027 | In Vercel Umgebungsvariablen und alte Deployments löschen |
+| bis Anfang Januar 2027 | Offene Pull Requests und Branches schließen, Repository archivieren |
 | 31.12.2027 | Vercel-Projekt, Mailadresse und Domain kündigen; Ko-fi-Verweis prüfen |
 
 ## Hinweisseite

@@ -1,6 +1,6 @@
 # nak-sued.stream
 
-**Der Dienst wurde zum 31.12.2026 eingestellt.**
+**Der Dienst wurde zum 28.12.2026 eingestellt.**
 
 Dieses Repository enthält nur noch die statische Hinweisseite. Gottesdienste werden über
 [IPTV der Neuapostolischen Kirche](https://iptv.nak.org/) übertragen.
